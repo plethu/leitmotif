@@ -19,7 +19,7 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 leitmotif = { path = "../../crates/leitmotif", version = "0.1.0-alpha.0" }
-godot = { version = "=0.5.5", default-features = false, features = ["api-4-6"] }
+godot = { version = "=0.5.6", default-features = false, features = ["api-4-6"] }
 leitmotif-recite = { path = "../../crates/leitmotif-recite", version = "0.1.0-alpha.0" }
 recite-core = { version = "0.1.0", git = "https://github.com/plethu/recite", rev = "190d3a1d041b2509f3b3f7f6a47691a5ca6c9638" }
 recite-runtime = { version = "0.1.0", git = "https://github.com/plethu/recite", rev = "190d3a1d041b2509f3b3f7f6a47691a5ca6c9638" }
